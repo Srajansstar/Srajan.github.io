@@ -1,43 +1,46 @@
 // Edit project content here.
 window.PROJECTS = [
   {
-    "id": "condensation",
+    "id": "seizure",
     "featured": false,
-    "category": "Graph learning",
-    "year": "2026 · Major Thesis",
-    "title": "Hypergraph & Graph Condensation",
-    "subtitle": "Complex Network Topologies · Algebraic Condensation",
-    "text": "Synthesizing compact graph and hypergraph proxies from large-scale networks via algebraic condensation, preserving multi-scale spectral properties and motif distributions.",
-    "detail": "Major thesis project at IDEA Lab, IISER TVM under Dr. Saptarshi Bej. Synthesizes compact graph and hypergraph proxies from large networks via algebraic condensation, preserving multi-scale spectral properties and higher-order motif distributions. Formulates gradient-free alignment objectives to couple discrete sketches with continuous representations, enabling memory-efficient GNN training on constrained hardware.",
-    "kind": "binary",
+    "category": "NeuroAI",
+    "year": "2026 · Ongoing",
+    "title": "Dynamic Graph Representations for EEG Seizure Detection",
+    "subtitle": "Time-Evolving Functional Connectivity · Network Sketches",
+    "text": "Developing compact graph representations of multichannel EEG signals and dynamic GNNs over time-evolving functional connectivity to track transient synchrony in epileptic seizures.",
+    "detail": "Ongoing project at IDEA Lab, IISER TVM under Dr. Saptarshi Bej. Developing an algorithm for compact graph representations of multichannel EEG signals that maps spectral-spatial interactions into discrete network sketches, alongside dynamic graph neural networks over time-evolving functional connectivity to track transient synchrony patterns for epileptic seizure detection.",
+    "kind": "network",
     "tags": [
       "Ongoing",
-      "Graph Condensation",
-      "Hypergraphs",
-      "Spectral Proxies",
-      "Scalable GNNs"
+      "Dynamic GNNs",
+      "EEG",
+      "Network Sketches",
+      "Seizure Detection"
     ],
-    "status": "Ongoing · Major Thesis"
+    "status": "Ongoing"
   },
   {
     "id": "binary",
     "featured": true,
     "category": "Graph learning",
-    "year": "2026 · First Author Preprint",
-    "title": "Fast Binary Graph Representations",
-    "subtitle": "Randomized Operator Sketching · Randomized Nyström Sampling",
-    "text": "Achieved 0.46s average latency across 10 benchmarks (9x to 2900x faster than baselines), matching continuous GNN accuracy with compact binary hash vectors.",
-    "detail": "First-author preprint under review (arXiv:2609.32641). Developed an algebraic hashing method via randomized Nyström operator sampling to produce extremely fast, compact binary node representations. Across 10 benchmarks, achieved 0.46s average latency (9x to 2900x faster than competitive baselines) while matching continuous GNN accuracy (up to 76.1%) with discrete binary vectors.",
+    "year": "ICLR 2027 · Major Thesis",
+    "title": "NyS-Binary: A Feature-Free, Algebraic Framework for Binary Node Representation Learning",
+    "subtitle": "Accepted at ICLR 2027 · Randomized Nyström Sketching",
+    "text": "Achieved 0.33s average generation latency across 10 benchmarks (16.4× faster than Bi-GCN, up to 5300× faster than learned baselines) with 32× memory compression.",
+    "detail": "Accepted at ICLR 2027 (Major thesis work and first-author paper at IDEA Lab, IISER TVM under Dr. Saptarshi Bej; earlier arXiv preprint: Extremely Fast and Compact Binary Graph Representations via Randomized Operator Sketching). Formulated an algebraic, feature-free hashing framework coupling randomized Nyström transition operator sketching with a leakage-safe semantic label-diffusion channel and adaptive median quantization. Achieved 0.33s average generation latency across 10 benchmarks (16.4× faster than Bi-GCN, up to 5300× faster than learned baselines) with 32× memory compression, achieving top accuracy among binary methods across 9 downstream probes and accelerating neuromorphic spiking networks (SADP: +26.96% over NodeSig, +9.60% over learned Bi-GCN).",
     "kind": "binary",
     "tags": [
+      "ICLR 2027",
+      "Major Thesis",
       "Binary Embeddings",
-      "Randomized Sketching",
-      "Nyström Operator",
+      "Nyström Sketching",
+      "Spiking Networks",
       "First Author",
-      "Scalability"
+      "32× Compression"
     ],
-    "status": "Preprint · Under review",
-    "url": "https://arxiv.org/abs/2609.32641"
+    "status": "Accepted at ICLR 2027 · Major Thesis",
+    "url": "https://openreview.net/forum?id=fbvBYNTB0C",
+    "arxiv": "https://arxiv.org/html/2609.32641v1"
   },
   {
     "id": "cortical",

@@ -1,62 +1,327 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Srajan Agarwal: Data Science researcher at IISER TVM exploring deep learning, computational neuroscience, and graph learning for brain connectivity and neurological disease biomarkers."><meta name="theme-color" content="#090d0f"><title>Srajan Agarwal | Graphs, brains & learning</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css?v=3"><script defer src="content.js?v=3"></script><script defer src="app.js?v=3"></script><script defer src="brain-data.js?v=3"></script><script defer src="brain.js?v=3"></script></head>
-<body><a class="skip" href="#main">Skip to content</a>
-<header><a class="wordmark" href="#home" aria-label="Srajan Agarwal home">Srajan Agarwal</a><button class="menu-button" aria-expanded="false" aria-controls="nav">Menu <span>☰</span></button><nav id="nav" aria-label="Main navigation"><a href="#home">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#personal">Guitar & Sketches</a><a href="#contact">Contact</a><a class="cv-nav" href="assets/Srajan-Agarwal-CV.pdf" target="_blank" rel="noopener">CV ↗</a></nav></header>
-<main id="main"><section class="neural-hero" id="home" aria-labelledby="hero-name"><div class="hero-background" role="img" aria-label="An animated brain made of interconnected graph nodes"><img src="assets/brain-network.svg" alt="" class="brain-fallback"><canvas id="brain-canvas" aria-hidden="true"></canvas></div><div class="hero-identity"><p class="hero-kicker">DEEP LEARNING & COMPUTATIONAL NEUROSCIENCE</p><h1 id="hero-name"><span class="hero-first-name">Srajan</span> <span class="hero-last-name">Agarwal</span></h1><p class="hero-intro">I’m a Data Science student at IISER Thiruvananthapuram working at the intersection of deep learning and computational neuroscience.</p><p class="hero-work">My research focuses on graph representation learning applied to brain networks. I explore how structural and functional connectivity govern neural information passing to support cognitive function, aiming to discover robust computational biomarkers for neurological diseases.</p><div class="hero-small-actions"><a href="#research">Explore my research <span aria-hidden="true">↗</span></a><button id="motion" aria-label="Pause brain animation" title="Pause animation">Ⅱ</button></div></div></section>
-<section class="research-section section" id="research"><div class="wrap"><div class="section-heading"><p class="eyebrow">RESEARCH</p><h2>What I’m working on.</h2><p>Graph learning, neural information passing, and computational neuroscience.</p></div><div class="filters" role="group" aria-label="Filter research"><button class="active" data-filter="All" aria-pressed="true">All work <span id="all-count">07</span></button><button data-filter="NeuroAI" aria-pressed="false">NeuroAI</button><button data-filter="Graph learning" aria-pressed="false">Graph learning</button><button data-filter="Neural decoding" aria-pressed="false">Neural decoding</button></div><p id="filter-status" class="sr-only" aria-live="polite"></p><div id="projects" class="project-grid"></div></div></section>
-<section class="wrap section publications" id="publications"><div class="section-heading"><p class="eyebrow">PUBLICATIONS</p><h2>Papers & preprints.</h2></div>
-<article class="paper"><span class="paper-number">01</span><div><div class="paper-tags"><span>PREPRINT</span><span>FIRST AUTHOR · UNDER REVIEW</span></div><h3><a href="https://arxiv.org/abs/2609.32641" target="_blank" rel="noopener">Extremely Fast and Compact Binary Graph Representations via Randomized Operator Sketching</a></h3><p><strong>Srajan Agarwal</strong>, Megha P, Bikas C Das, Zakaria Laskar, Saptarshi Bej</p><small>arXiv:2609.32641 · 2026</small></div><a class="paper-link" href="https://arxiv.org/abs/2609.32641" target="_blank" rel="noopener" aria-label="Read binary graph representations preprint">↗</a></article>
-<article class="paper"><span class="paper-number">02</span><div><div class="paper-tags"><span>PREPRINT</span><span>CO-AUTHOR</span></div><h3><a href="https://arxiv.org/abs/2610.03211" target="_blank" rel="noopener">HyperFuse: Fast Self-Supervised Node Embeddings for Attributed Hypergraphs</a></h3><p>Megha P, Harshit Kumar, <strong>Srajan Agarwal</strong>, Anirban Banerjee, Olaf Wolkenhauer, Saptarshi Bej</p><small>arXiv:2610.03211 · 2026</small></div><a class="paper-link" href="https://arxiv.org/abs/2610.03211" target="_blank" rel="noopener" aria-label="Read HyperFuse preprint">↗</a></article></section>
-<section class="experience-section section" id="experience"><div class="wrap experience-layout"><div><p class="eyebrow">EXPERIENCE</p><h2>Research experience.</h2><div class="toolbox"><span class="eyebrow">TOOLS I WORK WITH</span><p>PyTorch · PyG · MNE-Python<br>NumPy · SciPy · NetworkX<br>Neuropixels / IBL · Git · Linux</p></div></div><div class="timeline"><article><time>JUN 2026 - PRESENT</time><h3>Master’s Researcher (Major Thesis)</h3><p>IDEA Lab · IISER Thiruvananthapuram</p><span>Compact graph representations & scalable graph condensation.<br>Advisor: Dr. Saptarshi Bej</span></article><article><time>APR 2026 - PRESENT</time><h3>Remote NeuroAI Researcher</h3><p>Cajal Institute · CSIC, Madrid</p><span>Cortical graph modelling with source-localised EEG.<br>Advisor: Dr. Guiomar Niso</span></article><article><time>DEC 2024 - SEP 2025</time><h3>Undergraduate Researcher</h3><p>Medical Imaging Lab · IISER Thiruvananthapuram</p><span>Quantitative susceptibility mapping & tomographic reconstruction.<br>Advisor: Dr. Raji Susan Mathew</span></article><article><time>MAR 2025 - SEP 2025</time><h3>Machine Learning Researcher</h3><p>India AI Project</p><span>Collaborative NLP pipelines for regional news analysis.</span></article></div></div></section>
-<section class="education-section section" id="education"><div class="wrap"><div class="section-heading"><p class="eyebrow">EDUCATION</p><h2>Where I’ve studied.</h2></div><div class="education-list"><article><div class="education-stage"><span>2022-2027 (EXPECTED)</span><h3>Integrated BS-MS in Data Science</h3></div><div class="education-school"><h4>Indian Institute of Science Education and Research (IISER TVM)</h4><p>Thiruvananthapuram, Kerala</p><p class="education-note">Expected graduation: August 2027 · CGPA: 8.11 / 10 · Major Subject GPA: 8.66 / 10</p></div></article></div></div></section>
-<section class="wrap section personal" id="personal"><div class="section-heading"><p class="eyebrow">BEYOND RESEARCH</p><h2>Guitar & Sketchbook.</h2><p>Acoustic guitar and hand-drawn artwork away from the screen.</p></div><div class="creative-layout"><div class="guitar-card"><figure><img src="assets/guitar.jpg" alt="Srajan Agarwal playing acoustic guitar" loading="lazy"><figcaption><h3>Acoustic guitar</h3><p>Fingerstyle acoustic guitar away from the screen.</p></figcaption></figure></div><div class="sketches-block" id="sketches"><div class="sketches-header"><h3>Hand-drawn sketches</h3><p>Selected studies in graphite and colored pencil.</p><button type="button" class="btn-toggle-sketches" id="toggle-sketches" aria-expanded="false" aria-controls="sketch-gallery-wrap" onclick="setSketchesVisible()">View sample sketches ↓</button></div><div id="sketch-gallery-wrap" class="sketch-gallery-wrap" hidden><div id="sketch-gallery" class="sketch-mini-grid" aria-label="Sketch gallery"><div class="sketch-mini-card portrait" data-index="0"><div class="sketch-thumb-wrap portrait" data-sketch-index="0" role="button" tabindex="0" aria-label="Hand-drawn study 1" onclick="handleSketchClick(event, this, 0)"><img src="assets/sketch-01.jpg?v=2" alt="Hand-drawn study 1" loading="lazy"><div class="sketch-tap-prompt"><span class="sketch-tap-pill">Tap to reveal</span></div></div></div><div class="sketch-mini-card portrait" data-index="1"><div class="sketch-thumb-wrap portrait" data-sketch-index="1" role="button" tabindex="0" aria-label="Hand-drawn study 2" onclick="handleSketchClick(event, this, 1)"><img src="assets/sketch-02.jpg" alt="Hand-drawn study 2" loading="lazy"><div class="sketch-tap-prompt"><span class="sketch-tap-pill">Tap to reveal</span></div></div></div><div class="sketch-mini-card landscape" data-index="2"><div class="sketch-thumb-wrap landscape" data-sketch-index="2" role="button" tabindex="0" aria-label="Hand-drawn study 3" onclick="handleSketchClick(event, this, 2)"><img src="assets/sketch-03.jpg" alt="Hand-drawn study 3" loading="lazy"><div class="sketch-tap-prompt"><span class="sketch-tap-pill">Tap to reveal</span></div></div></div></div><div class="sketches-footer-actions"><button type="button" class="btn-hide-sketches" id="hide-sketches" onclick="setSketchesVisible(false)">Hide sketches ↑</button></div></div><noscript><p>Sketches coming soon.</p></noscript></div></div></section>
-<section class="contact-section" id="contact"><div class="wrap"><p class="eyebrow">CONTACT</p><div class="contact-layout"><h2>Get in touch.</h2><div><p>For research conversations, collaborations, or academic inquiries.</p><div class="contact-items"><div class="contact-item"><span class="contact-item-label">INSTITUTIONAL EMAIL</span><a class="email-link" href="mailto:srajan22@iisertvm.ac.in">srajan22@iisertvm.ac.in <span>↗</span></a></div><div class="contact-item"><span class="contact-item-label">PERSONAL EMAIL</span><a class="email-link" href="mailto:srajansstar@gmail.com">srajansstar@gmail.com <span>↗</span></a></div><div class="contact-item"><span class="contact-item-label">PHONE</span><a class="email-link" href="tel:+917587924130">+91-758-792-4130 <span>↗</span></a></div></div><div class="contact-links"><a href="https://github.com/Srajansstar" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/srajan-agarwal-214a75253/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="assets/Srajan-Agarwal-CV.pdf" target="_blank" rel="noopener">Curriculum vitae ↗</a><button id="copy-email">Copy IISER email</button><button id="copy-gmail">Copy Gmail</button></div><p class="sr-only" id="copy-status" role="status"></p></div></div></div></section></main>
-<footer class="wrap"><span>© <span id="year">2026</span> Srajan Agarwal</span><a href="assets/credits.txt" target="_blank" rel="noopener">Visual credits ↗</a><a href="#home">Back to top ↑</a></footer>
-<dialog id="project-dialog" aria-labelledby="dialog-title"><button class="close-dialog" aria-label="Close project details">×</button><div id="dialog-body"></div></dialog>
-<dialog id="sketch-dialog" aria-labelledby="sketch-dialog-title"><button class="close-dialog close-sketch-dialog" aria-label="Close sketch view">×</button><div id="sketch-dialog-body"></div></dialog>
-<script>
-var lastSketchToggle = 0;
-function setSketchesVisible(show) {
-  var now = Date.now();
-  if (typeof show !== 'boolean' && (now - lastSketchToggle < 150)) return;
-  lastSketchToggle = now;
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Srajan Agarwal: B.S.-M.S. Data Science researcher at IISER Thiruvananthapuram working on computational neuroscience and graph representation learning.">
+  <meta name="theme-color" content="#000000">
+  <title>Srajan Agarwal</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=10">
+  <script defer src="content.js?v=10"></script>
+  <script defer src="app.js?v=10"></script>
+  <script defer src="bg-graph.js?v=10"></script>
+  <script defer src="brain-data.js?v=10"></script>
+  <script defer src="brain.js?v=10"></script>
+</head>
+<body>
+  <canvas id="bg-graph-canvas" aria-hidden="true"></canvas>
+  <a class="skip" href="#main">Skip to content</a>
 
-  var wrap = document.getElementById('sketch-gallery-wrap');
-  var btn = document.getElementById('toggle-sketches');
-  if (!wrap) return;
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="Srajan Agarwal home">
+        <span>SRAJAN</span>
+        <span>AGARWAL</span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav" aria-label="Toggle menu">Menu ☰</button>
+      <nav id="nav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#publications">Publications</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#misc">Misc</a>
+        <a href="assets/Srajan-Agarwal-CV.pdf" target="_blank" rel="noopener">CV ↗</a>
+      </nav>
+    </div>
+  </header>
 
-  if (typeof show !== 'boolean') {
-    var isHidden = wrap.hasAttribute('hidden') || wrap.hidden || wrap.style.display === 'none' || (window.getComputedStyle && getComputedStyle(wrap).display === 'none');
-    show = isHidden;
-  }
+  <main id="main" class="page-shell">
+    <div class="layout" id="home">
+      <!-- LEFT COLUMN: Main Feed -->
+      <div class="feed">
+        <section class="feed-section" id="about">
+          <h1>About</h1>
+          <p class="lead">
+            Hey, I’m Srajan. I study Data Science (B.S.-M.S.) at IISER Thiruvananthapuram, working at the intersection of deep learning and computational neuroscience. My research centers on graph representation learning for brain networks: understanding how structural and functional connectivity support cognition and searching for reliable biomarkers of neurological disease. I am currently a Master’s researcher at IDEA Lab (IISER TVM) and a remote NeuroAI researcher at the Cajal Institute (CSIC, Madrid). Away from the screen, I play acoustic guitar and sketch.
+          </p>
+          <div class="interest-pills" aria-label="Research interests">
+            <span>Computational Neuroscience</span>
+            <span>Graph Representation Learning</span>
+            <span>Neural Dynamics</span>
+            <span>Geometric Deep Learning</span>
+            <span>Brain Networks</span>
+          </div>
+        </section>
 
-  if (show) {
-    wrap.removeAttribute('hidden');
-    wrap.hidden = false;
-    wrap.style.setProperty('display', 'flex', 'important');
-    if (btn) {
-      btn.textContent = 'Hide sample sketches ↑';
-      btn.setAttribute('aria-expanded', 'true');
+        <section class="feed-section" id="publications">
+          <div class="section-row">
+            <h2>Publications</h2>
+            <a href="https://scholar.google.com/citations?user=CMDl0NEAAAAJ&hl=en" target="_blank" rel="noopener" style="font-size: 11px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted);">Google Scholar ↗</a>
+          </div>
+          <div class="entry-list">
+            <article class="entry">
+              <h3><a href="https://openreview.net/forum?id=fbvBYNTB0C" target="_blank" rel="noopener">NyS-Binary: A Feature-Free, Algebraic Framework for Binary Node Representation Learning</a></h3>
+              <div class="entry-meta">
+                <a href="https://openreview.net/forum?id=fbvBYNTB0C" target="_blank" rel="noopener">OPENREVIEW ↗</a>
+                <a href="https://arxiv.org/html/2609.32641v1" target="_blank" rel="noopener">ARXIV ↗</a>
+                <span class="venue-pill">ICLR 2027 · ACCEPTED</span>
+                <span>FIRST AUTHOR</span>
+              </div>
+              <p><strong>Srajan Agarwal</strong>, Megha P, Bikas C Das, Zakaria Laskar, Saptarshi Bej.</p>
+              <p class="entry-note">Earlier arXiv preprint: <a href="https://arxiv.org/html/2609.32641v1" target="_blank" rel="noopener">Extremely Fast and Compact Binary Graph Representations via Randomized Operator Sketching ↗</a></p>
+            </article>
+            <article class="entry">
+              <h3><a href="https://arxiv.org/abs/2610.03211" target="_blank" rel="noopener">HyperFuse: Fast Self-Supervised Node Embeddings for Attributed Hypergraphs</a></h3>
+              <div class="entry-meta">
+                <a href="https://arxiv.org/abs/2610.03211" target="_blank" rel="noopener">ARXIV ↗</a>
+                <span>2026</span>
+                <span>CO-AUTHOR</span>
+              </div>
+              <p>Megha P, Harshit Kumar, <strong>Srajan Agarwal</strong>, Anirban Banerjee, Olaf Wolkenhauer, Saptarshi Bej. <em>arXiv:2610.03211</em>.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="feed-section" id="experience">
+          <h2>Experience</h2>
+          <div class="timeline">
+            <article class="timeline-item is-current">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div class="timeline-content">
+                <div class="entry-meta">
+                  <span class="timeline-date">JUN 2026 – PRESENT</span>
+                  <span>IDEA LAB · IISER TVM</span>
+                </div>
+                <h3>Master’s Researcher (Major Thesis)</h3>
+                <p>NyS-Binary algebraic node representation learning (Accepted at ICLR 2027, Major Thesis) and compact dynamic graph representations for EEG seizure detection. Advisor: Dr. Saptarshi Bej.</p>
+              </div>
+            </article>
+            <article class="timeline-item is-current">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div class="timeline-content">
+                <div class="entry-meta">
+                  <span class="timeline-date">APR 2026 – PRESENT</span>
+                  <span>CAJAL INSTITUTE · CSIC, MADRID</span>
+                </div>
+                <h3>Remote NeuroAI Researcher</h3>
+                <p>Dual-stream cortical GNNs on source-localised EEG for AD vs. FTD classification, with topology ablations and 3D Grad-CAM interpretation. Advisor: Dr. Guiomar Niso.</p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div class="timeline-content">
+                <div class="entry-meta">
+                  <span class="timeline-date">DEC 2024 – SEP 2025</span>
+                  <span>IISER TVM</span>
+                </div>
+                <h3>Undergraduate Researcher</h3>
+                <p>High-field brain MRI quantitative susceptibility mapping (QSM) and 3D sparse-angle tomographic reconstruction using Deep Image Prior. Advisor: Dr. Raji Susan Mathew.</p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div class="timeline-content">
+                <div class="entry-meta">
+                  <span class="timeline-date">MAR 2025 – SEP 2025</span>
+                  <span>INDIA AI PROJECT</span>
+                </div>
+                <h3>Machine Learning Researcher</h3>
+                <p>Built a real-time NLP and NER pipeline and fine-tuned language models to classify and forecast regional news incidents.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="feed-section" id="education">
+          <h2>Education</h2>
+          <div class="entry-list">
+            <article class="entry">
+              <h3>B.S.–M.S. in Data Science</h3>
+              <div class="entry-meta">
+                <span>NOV 2022 – PRESENT</span>
+                <span>IISER THIRUVANANTHAPURAM</span>
+              </div>
+              <p><strong>CGPA: 8.26 / 10</strong> <small style="font-size: 12.5px; color: var(--subtle); margin-left: 6px;">(Major Years GPA: 8.85 / 10)</small></p>
+              <p>Expected graduation: August 2027.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="feed-section" id="projects">
+          <div class="section-row">
+            <h2>Projects</h2>
+            <div class="filters" role="group" aria-label="Filter projects">
+              <button class="active" data-filter="All" aria-pressed="true">All <span id="all-count">07</span></button>
+              <button data-filter="NeuroAI" aria-pressed="false">NeuroAI</button>
+              <button data-filter="Graph learning" aria-pressed="false">Graph</button>
+              <button data-filter="Neural decoding" aria-pressed="false">Decoding</button>
+            </div>
+          </div>
+          <p id="filter-status" class="sr-only" aria-live="polite"></p>
+          <div id="projects-list" class="project-blocks"></div>
+        </section>
+
+        <section class="feed-section" id="misc">
+          <h2>Misc</h2>
+          <div class="misc-grid">
+            <figure class="guitar-figure">
+              <div class="guitar-crop">
+                <img src="assets/guitar.jpg" alt="Srajan Agarwal playing acoustic guitar" loading="lazy">
+              </div>
+              <figcaption>Acoustic guitar, fingerstyle away from the screen.</figcaption>
+            </figure>
+
+            <div class="sketches-block" id="sketches">
+              <div class="sketches-head">
+                <p>Selected studies in graphite and colored pencil.</p>
+                <button type="button" class="btn-toggle-sketches" id="toggle-sketches" aria-expanded="false" aria-controls="sketch-gallery-wrap" onclick="setSketchesVisible()">View sample sketches ↓</button>
+              </div>
+              <div id="sketch-gallery-wrap" class="sketch-gallery-wrap" hidden>
+                <div id="sketch-gallery" class="sketch-mini-grid" aria-label="Sketch gallery">
+                  <div class="sketch-mini-card portrait" data-index="0">
+                    <div class="sketch-thumb-wrap portrait" data-sketch-index="0" role="button" tabindex="0" aria-label="Hand-drawn study 1" onclick="handleSketchClick(event, this, 0)">
+                      <img src="assets/sketch-01.jpg?v=2" alt="Hand-drawn study 1" loading="lazy">
+                      <div class="sketch-tap-prompt"><span class="sketch-tap-pill">Tap to reveal</span></div>
+                    </div>
+                  </div>
+                  <div class="sketch-mini-card portrait" data-index="1">
+                    <div class="sketch-thumb-wrap portrait" data-sketch-index="1" role="button" tabindex="0" aria-label="Hand-drawn study 2" onclick="handleSketchClick(event, this, 1)">
+                      <img src="assets/sketch-02.jpg" alt="Hand-drawn study 2" loading="lazy">
+                      <div class="sketch-tap-prompt"><span class="sketch-tap-pill">Tap to reveal</span></div>
+                    </div>
+                  </div>
+                  <div class="sketch-mini-card landscape" data-index="2">
+                    <div class="sketch-thumb-wrap landscape" data-sketch-index="2" role="button" tabindex="0" aria-label="Hand-drawn study 3" onclick="handleSketchClick(event, this, 2)">
+                      <img src="assets/sketch-03.jpg" alt="Hand-drawn study 3" loading="lazy">
+                      <div class="sketch-tap-prompt"><span class="sketch-tap-pill">Tap to reveal</span></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="sketches-footer-actions">
+                  <button type="button" class="btn-hide-sketches" id="hide-sketches" onclick="setSketchesVisible(false)">Hide sketches ↑</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- RIGHT COLUMN: Sticky Profile Sidebar -->
+      <aside class="sidebar">
+        <div class="sidebar-sticky">
+          <div class="avatar-circle neural-hero" id="avatar-toggle" role="button" tabindex="0" aria-label="Tap to pulse wave and toggle brain connectome" title="Tap to pulse wave & toggle connectome">
+            <img src="assets/profile.jpg?v=2" alt="Srajan Agarwal" class="profile-photo">
+            <div class="hero-background avatar-brain-layer" aria-hidden="true">
+              <img src="assets/brain-network.svg" alt="" class="brain-fallback">
+              <canvas id="brain-canvas"></canvas>
+            </div>
+            <button id="motion" class="motion-btn" type="button" aria-label="Pause brain animation" title="Pause animation" onclick="event.stopPropagation()">Ⅱ</button>
+          </div>
+          <p class="sidebar-name">Srajan Agarwal</p>
+          <span class="sidebar-status"><span class="status-dot" aria-hidden="true"></span>Open to research collaborations</span>
+
+          <div class="social-row" aria-label="Links">
+            <a href="https://github.com/Srajansstar" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1-.02-1.96-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18.92-.26 1.91-.39 2.89-.39.98 0 1.97.13 2.89.39 2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.35.78 1.05.78 2.12 0 1.53-.01 2.76-.01 3.14 0 .31.21.67.8.55C20.21 21.39 23.5 17.08 23.5 12 23.5 5.65 18.35.5 12 .5Z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/srajan-agarwal-214a75253/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
+            </a>
+            <a href="https://scholar.google.com/citations?user=CMDl0NEAAAAJ&hl=en" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 3 1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3Zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9ZM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72Z"/></svg>
+            </a>
+            <a href="mailto:srajan22@iisertvm.ac.in" aria-label="Email" title="srajan22@iisertvm.ac.in">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            </a>
+            <a href="assets/Srajan-Agarwal-CV.pdf" target="_blank" rel="noopener" aria-label="CV" title="Curriculum Vitae">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>
+            </a>
+          </div>
+
+          <div class="sidebar-bio">
+            <p>NeuroAI &amp; Graph ML Researcher</p>
+            <p>IISER Thiruvananthapuram</p>
+            <p class="sidebar-email"><a href="mailto:srajan22@iisertvm.ac.in">srajan22@iisertvm.ac.in</a></p>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>© <span id="year">2026</span> Srajan Agarwal</span>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <dialog id="project-dialog" aria-labelledby="dialog-title">
+    <button class="close-dialog" type="button" aria-label="Close project details">×</button>
+    <div id="dialog-body"></div>
+  </dialog>
+
+  <dialog id="sketch-dialog" aria-label="Sketch preview">
+    <button class="close-dialog close-sketch-dialog" type="button" aria-label="Close sketch view">×</button>
+    <div id="sketch-dialog-body"></div>
+  </dialog>
+
+  <script>
+    var lastSketchToggle = 0;
+    function setSketchesVisible(show) {
+      var now = Date.now();
+      if (typeof show !== 'boolean' && (now - lastSketchToggle < 150)) return;
+      lastSketchToggle = now;
+      var wrap = document.getElementById('sketch-gallery-wrap');
+      var btn = document.getElementById('toggle-sketches');
+      if (!wrap) return;
+      if (typeof show !== 'boolean') {
+        var isHidden = wrap.hasAttribute('hidden') || wrap.hidden || wrap.style.display === 'none' || (window.getComputedStyle && getComputedStyle(wrap).display === 'none');
+        show = isHidden;
+      }
+      if (show) {
+        wrap.removeAttribute('hidden');
+        wrap.hidden = false;
+        wrap.style.setProperty('display', 'flex', 'important');
+        if (btn) { btn.textContent = 'Hide sample sketches ↑'; btn.setAttribute('aria-expanded', 'true'); }
+      } else {
+        wrap.setAttribute('hidden', '');
+        wrap.hidden = true;
+        wrap.style.setProperty('display', 'none', 'important');
+        if (btn) { btn.textContent = 'View sample sketches ↓'; btn.setAttribute('aria-expanded', 'false'); }
+      }
     }
-  } else {
-    wrap.setAttribute('hidden', '');
-    wrap.hidden = true;
-    wrap.style.setProperty('display', 'none', 'important');
-    if (btn) {
-      btn.textContent = 'View sample sketches ↓';
-      btn.setAttribute('aria-expanded', 'false');
+    function handleSketchClick(evt, el, index) {
+      if (evt && evt.stopPropagation) evt.stopPropagation();
+      if (!el) return;
+      if (!el.classList.contains('revealed')) {
+        el.classList.add('revealed');
+      } else if (typeof window.openSketchModal === 'function') {
+        window.openSketchModal(index);
+      }
     }
-  }
-}
-function handleSketchClick(evt, el, index) {
-  if (evt && evt.stopPropagation) evt.stopPropagation();
-  if (!el) return;
-  if (!el.classList.contains('revealed')) {
-    el.classList.add('revealed');
-  } else if (typeof window.openSketchModal === 'function') {
-    window.openSketchModal(index);
-  }
-}
-window.handleSketchClick = handleSketchClick;
-</script>
-</body></html>
+    window.handleSketchClick = handleSketchClick;
+
+    // Avatar click: huge site-wide wave + toggle brain globe
+    (function () {
+      var av = document.getElementById('avatar-toggle');
+      if (!av) return;
+      function pulseAvatar(evt) {
+        var r = av.getBoundingClientRect();
+        var x = (evt && typeof evt.clientX === 'number' && evt.clientX > 0) ? evt.clientX : r.left + r.width / 2;
+        var y = (evt && typeof evt.clientY === 'number' && evt.clientY > 0) ? evt.clientY : r.top + r.height / 2;
+        if (typeof window.triggerSiteWave === 'function') {
+          window.triggerSiteWave(x, y);
+        }
+        av.classList.remove('pulse-ring');
+        void av.offsetWidth;
+        av.classList.add('pulse-ring');
+      }
+      av.addEventListener('click', pulseAvatar);
+      av.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pulseAvatar(); }
+      });
+    })();
+  </script>
+</body>
+</html>

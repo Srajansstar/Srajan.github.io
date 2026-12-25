@@ -5,85 +5,83 @@ const projects = window.PROJECTS || [];
 
 function render(filter='All') {
   const list = projects.filter(p => filter === 'All' || p.category === filter);
-  const grid = $('#projects');
-  grid.classList.toggle('filtered', filter !== 'All');
+  const grid = $('#projects-list');
+  if (!grid) return;
 
-  const featured = list.filter(p => p.featured);
-  const supporting = list.filter(p => !p.featured);
-
-  const renderCard = (p) => {
-    const isOngoing = p.tags.some(t => t.toLowerCase() === 'ongoing');
+  const html = list.map(p => {
+    const meta = [];
+    if (p.url) {
+      const label = p.url.includes('openreview') ? 'OPENREVIEW ↗' : (p.url.includes('arxiv') ? 'ARXIV ↗' : (p.url.includes('ieee') ? 'IEEE XPLORE ↗' : 'PAPER ↗'));
+      meta.push(`<a href="${escapeHTML(p.url)}" target="_blank" rel="noopener">${label}</a>`);
+    }
+    if (p.arxiv) {
+      meta.push(`<a href="${escapeHTML(p.arxiv)}" target="_blank" rel="noopener">ARXIV ↗</a>`);
+    }
+    if (p.github) {
+      meta.push(`<a href="${escapeHTML(p.github)}" target="_blank" rel="noopener">GITHUB ↗</a>`);
+    }
+    meta.push(`<span>${escapeHTML(p.year)}</span>`);
     return `
-      <article class="project-card ${p.featured ? 'featured' : 'supporting'} ${isOngoing ? 'is-ongoing' : ''}" data-id="${escapeHTML(p.id)}">
-        <div class="project-meta">
-          <span>${p.featured ? '<span class="featured-label">Featured work</span> · ' : ''}${isOngoing ? '<span class="ongoing-badge">Ongoing</span> · ' : ''}${escapeHTML(p.category)}</span>
-          <span>${escapeHTML(p.year)}</span>
+      <article class="project-block" data-id="${escapeHTML(p.id)}">
+        <div class="project-block-top">
+          <span class="project-cat">${escapeHTML(p.category)}</span>
+          <span class="project-year">${escapeHTML(p.year)}</span>
         </div>
-        <h3>${escapeHTML(p.title)}</h3>
+        <h3><button type="button" class="entry-trigger" data-project="${escapeHTML(p.id)}">${escapeHTML(p.title)}</button></h3>
         <p>${escapeHTML(p.text)}</p>
-        <div class="project-tag-list">
-          ${p.tags.slice(0, 3).map(t => `<span class="project-tag ${t.toLowerCase() === 'ongoing' ? 'tag-ongoing' : ''}">${escapeHTML(t)}</span>`).join('')}
-        </div>
-        <div class="project-card-footer">
-          <button class="project-more" data-project="${escapeHTML(p.id)}" aria-label="Read more about ${escapeHTML(p.title)}">Details <span>↗</span></button>
-          <div class="project-links">
-            ${p.url ? `<a class="project-link" href="${escapeHTML(p.url)}" target="_blank" rel="noopener" aria-label="Read paper for ${escapeHTML(p.title)}">Paper ↗</a>` : ''}
-            ${p.github ? `<a class="project-link" href="${escapeHTML(p.github)}" target="_blank" rel="noopener" aria-label="View code on GitHub for ${escapeHTML(p.title)}">Code ↗</a>` : ''}
-            ${!p.url && !p.github ? `<span class="project-status-badge ${isOngoing ? 'ongoing-status' : ''}">${escapeHTML(p.status || 'Research')}</span>` : ''}
-          </div>
-        </div>
+        <div class="project-block-meta">${meta.filter(m => m.includes('<a ')).join('')}</div>
       </article>
     `;
-  };
+  }).join('');
 
-  let html = '';
-  if (featured.length) {
-    html += `<div class="featured-projects-grid">${featured.map(renderCard).join('')}</div>`;
-  }
-  if (supporting.length) {
-    html += `<div class="supporting-projects-grid">${supporting.map(renderCard).join('')}</div>`;
-  }
   grid.innerHTML = html;
 
-  $('#filter-status').textContent = `Showing ${list.length} projects${filter === 'All' ? '' : ` in ${filter}`}.`;
+  const filterStatus = $('#filter-status');
+  if (filterStatus) filterStatus.textContent = `Showing ${list.length} projects${filter === 'All' ? '' : ` in ${filter}`}.`;
   const allCount = $('#all-count');
   if (allCount) allCount.textContent = String(projects.length).padStart(2, '0');
 }
 
 render();
 
-$('.filters').addEventListener('click', e => {
-  const b = e.target.closest('[data-filter]');
-  if (!b) return;
-  document.querySelectorAll('[data-filter]').forEach(x => {
-    x.classList.toggle('active', x === b);
-    x.setAttribute('aria-pressed', String(x === b));
+const filtersEl = $('.filters');
+if (filtersEl) {
+  filtersEl.addEventListener('click', e => {
+    const b = e.target.closest('[data-filter]');
+    if (!b) return;
+    document.querySelectorAll('[data-filter]').forEach(x => {
+      x.classList.toggle('active', x === b);
+      x.setAttribute('aria-pressed', String(x === b));
+    });
+    render(b.dataset.filter);
   });
-  render(b.dataset.filter);
-});
+}
 
 const dialog = $('#project-dialog');
-$('#projects').addEventListener('click', e => {
-  const button = e.target.closest('[data-project]');
-  if (!button) return;
-  const p = projects.find(x => x.id === button.dataset.project);
-  if (!p) return;
-  $('#dialog-body').innerHTML = `
-    <p class="eyebrow">${escapeHTML(p.category)} · ${escapeHTML(p.status)}</p>
-    <h2 id="dialog-title">${escapeHTML(p.title)}</h2>
-    ${p.subtitle ? `<p class="dialog-subtitle"><em>${escapeHTML(p.subtitle)}</em></p>` : ''}
-    <p class="dialog-detail">${escapeHTML(p.detail)}</p>
-    <div class="tags">${p.tags.map(t => `<span>${escapeHTML(t)}</span>`).join('')}</div>
-    <div class="dialog-actions">
-      ${p.url ? `<a class="button" href="${escapeHTML(p.url)}" target="_blank" rel="noopener">Read the paper ↗</a>` : ''}
-      ${p.github ? `<a class="button button-outline" href="${escapeHTML(p.github)}" target="_blank" rel="noopener">View code on GitHub ↗</a>` : ''}
-      ${!p.url && !p.github ? `<span class="dialog-status-pill">Code &amp; manuscript in preparation</span>` : ''}
-      <a class="text-link" href="mailto:srajan22@iisertvm.ac.in?subject=${encodeURIComponent(p.title)}">Inquire about this project ↗</a>
-    </div>
-  `;
-  dialog.showModal();
-  document.body.style.overflow = 'hidden';
-});
+const projectsContainer = $('#projects-list');
+if (projectsContainer && dialog) {
+  projectsContainer.addEventListener('click', e => {
+    const button = e.target.closest('[data-project]');
+    if (!button) return;
+    const p = projects.find(x => x.id === button.dataset.project);
+    if (!p) return;
+    $('#dialog-body').innerHTML = `
+      <p class="eyebrow">${escapeHTML(p.category)} · ${escapeHTML(p.status)}</p>
+      <h2 id="dialog-title">${escapeHTML(p.title)}</h2>
+      ${p.subtitle ? `<p class="dialog-subtitle"><em>${escapeHTML(p.subtitle)}</em></p>` : ''}
+      <p class="dialog-detail">${escapeHTML(p.detail)}</p>
+      <div class="tags">${p.tags.map(t => `<span>${escapeHTML(t)}</span>`).join('')}</div>
+      <div class="dialog-actions">
+        ${p.url ? `<a class="button" href="${escapeHTML(p.url)}" target="_blank" rel="noopener">Read the paper ↗</a>` : ''}
+        ${p.arxiv ? `<a class="button button-outline" href="${escapeHTML(p.arxiv)}" target="_blank" rel="noopener">arXiv preprint ↗</a>` : ''}
+        ${p.github ? `<a class="button button-outline" href="${escapeHTML(p.github)}" target="_blank" rel="noopener">View code on GitHub ↗</a>` : ''}
+        ${!p.url && !p.github ? `<span class="dialog-status-pill">Code &amp; manuscript in preparation</span>` : ''}
+      </div>
+    `;
+    dialog.showModal();
+    document.body.style.overflow = 'hidden';
+  });
+}
 
 $('.close-dialog').addEventListener('click', () => dialog.close());
 dialog.addEventListener('click', e => {
